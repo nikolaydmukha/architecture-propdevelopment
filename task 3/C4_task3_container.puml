@@ -1,0 +1,31 @@
+@startuml C4Container
+
+!include base/C4_Container.puml
+    title Контейнерная диаграмма PropDevelopment — интеграция с Умным домом
+
+        Person(owner, "Собственник", "Использует мобильное приложение")
+
+        System_Boundary(pd, "PropDevelopment") {
+            Container(mobile, "Витрина сервисов для собственников", "Интерфейс управления домофоном и шлагбаумом")
+            Container(auth, "auth-service-1", "Keycloak", "Аутентификация пользователей и выдача токенов")
+            Container(core, "tenant-core-app", "Spring Boot", "Бизнес-логика сервисов для собственников")
+            ContainerDb(coredb, "tenant-core-db", "PostgreSQL", "Данные собственников, жильцов, объектов и разрешений")
+            Container(integration, "smart-home-integration-service", "Spring Boot", "Интеграция с платформой партнёра, проверка прав, маршрутизация команд и обработка событий")
+            ContainerDb(integrationdb, "smart-home-db", "PostgreSQL", "Связи с внешними устройствами, технические статусы и журнал интеграционных операций")
+        }
+
+        System_Ext(partner, "Платформа партнёра «Умный дом»", "Управление устройствами, распознавание лиц и номеров, обработка команд")
+        System_Ext(intercom, "Интеллектуальный домофон", "Видеозвонок, распознавание лица, открытие двери")
+        System_Ext(barrier, "Интеллектуальный шлагбаум", "Распознавание автомобильного номера, управление въездом")
+
+        Rel(owner, mobile, "Использует")
+        Rel(mobile, auth, "Аутентификация", "OIDC / OAuth 2.0")
+        Rel(mobile, core, "Запросы к сервисам собственника", "HTTPS REST")
+        Rel(core, coredb, "Чтение и изменение данных", "JDBC")
+        Rel(core, integration, "Запросы на управление доступом", "HTTPS REST, внутренний API")
+        Rel(integration, coredb, "Получение данных об объектах и правах", "Внутренний API")
+        Rel(integration, integrationdb, "Чтение и запись технических данных", "JDBC")
+        Rel(integration, partner, "Команды, разрешения, статусы и события", "HTTPS REST API, Webhook")
+        Rel(partner, intercom, "Управление домофоном")
+        Rel(partner, barrier, "Управление шлагбаумом")
+@enduml
