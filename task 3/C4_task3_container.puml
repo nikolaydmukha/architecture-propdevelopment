@@ -1,0 +1,33 @@
+@startuml C4Container
+
+!include base/C4_Container.puml
+    title Контейнерная диаграмма PropDevelopment — интеграция с Умным домом
+
+        Person(owner, "Собственник", "Использует мобильное приложение")
+
+        System_Boundary(pd, "PropDevelopment") {
+            Container(mobile, "Витрина сервисов для собственников", "Мобильное приложение", "Интерфейс управления домофоном и шлагбаумом")
+            Container(auth, "auth-service-1", "Keycloak", "Аутентификация пользователей и выдача токенов")
+            Container(core, "tenant-core-app", "Spring Boot", "Бизнес-логика сервисов для собственников, предоставление внутреннего API для интеграционного сервиса")
+            ContainerDb(coredb, "tenant-core-db", "PostgreSQL", "Данные собственников, жильцов, объектов и разрешений")
+            Container(integration, "smart-home-integration-service", "Spring Boot", "Проверка прав, маршрутизация команд, приём и обработка событий партнёра")
+            ContainerDb(integrationdb, "smart-home-db", "PostgreSQL", "Связи с внешними устройствами, технические статусы и журнал интеграционных операций")
+        }
+
+        System_Ext(partner, "Платформа партнёра «Умный дом»", "Управление устройствами, распознавание лиц и автомобильных номеров, обработка команд и формирование событий")
+        System_Ext(intercom, "Интеллектуальный домофон", "Видеозахват, видеозвонок и исполнение команды открытия двери")
+        System_Ext(barrier, "Интеллектуальный шлагбаум", "Получение данных с камеры и исполнение команды управления въездом")
+
+        Rel(owner, mobile, "Использует")
+        Rel(mobile, auth, "Аутентификация", "OIDC / OAuth 2.0")
+        Rel(mobile, core, "Запросы к сервисам собственника", "HTTPS REST")
+        Rel(core, coredb, "Чтение и изменение данных", "JDBC")
+        Rel(core, integration, "Передача команд на управление доступом", "HTTPS REST, внутренний API")
+        Rel(integration, core, "Запрос данных об объектах и правах, передача результатов обработки событий", "HTTPS REST, внутренний API")
+        Rel(integration, integrationdb, "Чтение и запись технических данных", "JDBC")
+        Rel(integration, partner, "Передача команд и разрешений, запрос статусов", "HTTPS REST API")
+        Rel(partner, integration, "Передача входящих событий через Webhook", "HTTPS")
+
+        Rel(partner, intercom, "Передача команд, получение видео и событий")
+        Rel(partner, barrier, "Передача команд, получение данных с камеры и событий")
+@enduml

@@ -1,0 +1,188 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="propdevelopment-task1" name="Безопасность данных">
+    <mxGraphModel dx="5838" dy="4575" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4800" pageHeight="2200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="center" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F2747;strokeColor=#0B1B32;fontColor=#FFFFFF;fontSize=24;align=center;verticalAlign=middle;spacing=12;arcSize=12;fontStyle=1;" value="&lt;div style=&quot;&quot;&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18));&quot;&gt;БЕЗОПАСНОСТЬ ДАННЫХ&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="550" x="1900" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="pub" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontColor=#172033;fontSize=20;align=center;verticalAlign=middle;spacing=12;arcSize=12;fontStyle=1;" value="&lt;b&gt;ПУБЛИЧНЫЕ ДАННЫЕ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="78" width="520" x="650" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="e-center-pub" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=2;endArrow=block;endFill=1;" target="pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Примеры данных компании:&lt;/b&gt;&lt;br&gt;• Каталог объектов недвижимости: адреса, площади, планировки, характеристики, цены&lt;br&gt;• Открытые описания жилых комплексов и инфраструктуры&lt;br&gt;• Публичные сведения о компании и общедоступные материалы онлайн-витрины" vertex="1">
+          <mxGeometry height="250" width="520" x="650" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pub-data" edge="1" parent="1" source="pub" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=2;endArrow=block;endFill=1;" target="pub-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-1" edge="1" parent="1" source="pub-risk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#0284C7;strokeWidth=2;" target="pub-risk-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-risk-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00CC00;strokeColor=#16A34A;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Утечка&lt;/b&gt;&amp;nbsp;-&amp;nbsp;&lt;b&gt;НЕЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Данные предназначены для открытого распространения; риск возникает, если вместе с ними опубликованы скрытые поля или служебные данные.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="520" x="650" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e-pub-data-pub-risk-1" edge="1" parent="1" source="pub-data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0284C7;strokeWidth=2;endArrow=block;endFill=1;" target="pub-risk-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-2" edge="1" parent="1" source="pub-risk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#0284C7;strokeWidth=2;" target="pub-risk-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-risk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Потеря&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Недоступность каталога мешает подбору и бронированию объектов, снижает продажи и лояльность пользователей.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="520" x="650" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-3" edge="1" parent="1" source="pub-risk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#0284C7;strokeWidth=2;" target="pub-risk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-risk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Искажение&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Неверные цены, площади или характеристики вводят покупателя в заблуждение и могут привести к претензиям и ошибкам бронирования.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="520" x="650" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-4" edge="1" parent="1" source="pub-risk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#0284C7;strokeWidth=2;" target="pub-risk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-risk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Некачественные данные&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Устаревшие или неполные карточки объектов ухудшают поиск, сравнение и качество клиентского решения.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="520" x="650" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="pub-risk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00CC00;strokeColor=#16A34A;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Обесценивание&lt;/b&gt; - &lt;b&gt;НЕЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Публичная информация быстро устаревает, но её ценность обычно можно восстановить обновлением каталога.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="520" x="650" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="int" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontColor=#172033;fontSize=20;align=center;verticalAlign=middle;spacing=12;arcSize=12;fontStyle=1;" value="&lt;b&gt;ВНУТРЕННИЕ ДАННЫЕ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="78" width="560" x="1260" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="e-center-int" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=2;endArrow=block;endFill=1;" target="int">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="int-data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Примеры данных компании:&lt;/b&gt;&lt;br&gt;• Внутренние бизнес-процессы и регламенты команд&lt;br&gt;• Техническая документация, схемы интеграций, контракты API и настройки сервисов&lt;br&gt;• Служебные сведения о работе витрин, BI-отчётности&lt;br&gt;• Операционные отчёты, не позволяющие идентифицировать человека" vertex="1">
+          <mxGeometry height="250" width="560" x="1260" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e-int-data" edge="1" parent="1" source="int" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=2;endArrow=block;endFill=1;" target="int-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-7" edge="1" parent="1" source="int-risk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#7C3AED;strokeWidth=2;" target="int-risk-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="int-risk-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Утечка&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Раскрытие архитектуры, контрактов API и настроек облегчает подготовку атак&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="560" x="1260" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e-int-data-int-risk-1" edge="1" parent="1" source="int-data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#7C3AED;strokeWidth=2;endArrow=block;endFill=1;" target="int-risk-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-8" edge="1" parent="1" source="int-risk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#7C3AED;strokeWidth=2;" target="int-risk-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="int-risk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Потеря&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Утрата регламентов, конфигураций и технической документации затруднит поддержку сервисов и восстановление после сбоев.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="560" x="1260" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-9" edge="1" parent="1" source="int-risk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#7C3AED;strokeWidth=2;" target="int-risk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="int-risk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Искажение&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Подмена внутренних инструкций, справочников или конфигураций может привести к ошибкам обработки и некорректным действиям сотрудников.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="560" x="1260" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-13" edge="1" parent="1" source="int-risk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#7C3AED;strokeWidth=2;" target="int-risk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="int-risk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Некачественные данные&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Несогласованные справочники и отчёты приводят к противоречивой аналитике и ошибочным управленческим решениям.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="560" x="1260" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="int-risk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00CC00;strokeColor=#16A34A;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Обесценивание&lt;/b&gt; - &lt;b&gt;НЕЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Часть внутренних сведений теряет актуальность при изменении процессов и архитектуры; последствия обычно ограничены при регулярном обновлении.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="560" x="1260" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="conf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontColor=#172033;fontSize=20;align=center;verticalAlign=middle;spacing=12;arcSize=12;fontStyle=1;" value="&lt;b&gt;КОНФИДЕНЦИАЛЬНЫЕ ДАННЫЕ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="78" width="760" x="2440" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="e-center-conf" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2;endArrow=block;endFill=1;" target="conf">
+          <mxGeometry relative="1" x="-0.6372" as="geometry">
+            <Array as="points">
+              <mxPoint x="2820" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="conf-data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Примеры данных компании:&lt;/b&gt;&lt;br&gt;• Персональные данные клиентов: ФИО, телефон, e-mail&lt;br&gt;• Персональные данные собственников и сведения об их обращениях&lt;br&gt;• История бронирований, осмотров и взаимодействий с CRM&lt;br&gt;• Данные по ЖКУ: начисления, оплаты, обращения, сведения о квартире&lt;br&gt;• Идентификаторы учётных записей и сведения о доступе&amp;nbsp;" vertex="1">
+          <mxGeometry height="250" width="760" x="2440" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e-conf-data" edge="1" parent="1" source="conf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2;endArrow=block;endFill=1;" target="conf-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-14" edge="1" parent="1" source="conf-risk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#D97706;strokeWidth=2;" target="conf-risk-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="conf-risk-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6666;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Утечка&lt;/b&gt; - &lt;b&gt;КРИТИЧЕСКИЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Уже наблюдалось отображение ФИО другого клиента; несогласованные точки регистрации, потоки данных и API партнёров повышают вероятность массового раскрытия ПДн.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="2440" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e-conf-data-conf-risk-1" edge="1" parent="1" source="conf-data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#D97706;strokeWidth=2;endArrow=block;endFill=1;" target="conf-risk-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-15" edge="1" parent="1" source="conf-risk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#D97706;strokeWidth=2;" target="conf-risk-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="conf-risk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Потеря&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Потеря клиентских карточек, истории сделок, оплат или обращений нарушит обслуживание и может осложнить подтверждение обязательств; резервное копирование снижает, но не исключает риск.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="2440" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-16" edge="1" parent="1" source="conf-risk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#D97706;strokeWidth=2;" target="conf-risk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="conf-risk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6666;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Искажение&lt;/b&gt; - &lt;b&gt;КРИТИЧЕСКИЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Подмена связи «пользователь—квартира—договор» или платёжных сведений может открыть чужой кабинет, изменить начисления и повлиять на сделку.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="2440" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-18" edge="1" parent="1" source="conf-risk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#D97706;strokeWidth=2;" target="conf-risk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="conf-risk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6666;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Некачественные данные&lt;/b&gt; - &lt;b&gt;КРИТИЧЕСКИЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Дубли и расхождения между точками регистрации ведут к смешению профилей; жалобы на чужие данные подтверждают актуальность риска.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="2440" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="conf-risk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Обесценивание&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Устаревшие контакты, статусы бронирования и сведения о собственнике мешают коммуникациям и обслуживанию&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="2440" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="sec" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;fontColor=#172033;fontSize=20;align=center;verticalAlign=middle;spacing=12;arcSize=12;fontStyle=1;" value="&lt;b&gt;СЕКРЕТНЫЕ ДАННЫЕ&lt;/b&gt;" vertex="1">
+          <mxGeometry height="78" width="760" x="3360" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="e-center-sec" edge="1" parent="1" source="center" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=block;endFill=1;" target="sec">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-data" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Примеры данных компании:&lt;/b&gt;&lt;br&gt;• Пароли, хеши паролей, токены, ключи API и сертификаты&lt;br&gt;• Секреты интеграций с госорганами, платёжной системой и поставщиками ЖКУ&lt;br&gt;• Приватные ключи, учётные данные администраторов и привилегированных сервисных аккаунтов&lt;br&gt;• Резервные копии/дампы, если они содержат секреты или полные массивы персональных данных" vertex="1">
+          <mxGeometry height="250" width="760" x="3360" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="e-sec-data" edge="1" parent="1" source="sec" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=block;endFill=1;" target="sec-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-19" edge="1" parent="1" source="sec-risk-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#DC2626;strokeWidth=2;" target="sec-risk-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-risk-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6666;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Утечка&lt;/b&gt; - &lt;b&gt;КРИТИЧЕСКИЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Компрометация ключей, токенов или админских учётных данных позволяет обходить контроль доступа, читать и изменять данные нескольких систем.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="3360" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e-sec-data-sec-risk-1" edge="1" parent="1" source="sec-data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#DC2626;strokeWidth=2;endArrow=block;endFill=1;" target="sec-risk-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-20" edge="1" parent="1" source="sec-risk-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#DC2626;strokeWidth=2;" target="sec-risk-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-risk-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Потеря&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Утрата ключей/сертификатов может остановить интеграции и аутентификацию; восстановление требует перевыпуска и ротации.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="3360" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-21" edge="1" parent="1" source="sec-risk-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#DC2626;strokeWidth=2;" target="sec-risk-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-risk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FF6666;strokeColor=#DC2626;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Искажение&lt;/b&gt; - &lt;b&gt;КРИТИЧЕСКИЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Подмена ключей, сертификатов или параметров доверия позволяет перенаправить обмен данными либо выдать злоумышленнику доступ.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="3360" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="AOTOuQiIqug4zoVXQgOg-22" edge="1" parent="1" source="sec-risk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=#DC2626;strokeWidth=2;" target="sec-risk-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-risk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEFE32;strokeColor=#D97706;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Некачественные данные&lt;/b&gt; - &lt;b&gt;ЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Слабые, повторно используемые или неактуальные секреты снижают надёжность аутентификации и контроля доступа.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="3360" y="1430" as="geometry" />
+        </mxCell>
+        <mxCell id="sec-risk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#00CC00;strokeColor=#16A34A;fontColor=#172033;fontSize=15;align=left;verticalAlign=middle;spacing=12;arcSize=12;" value="&lt;b&gt;Риск: Обесценивание&lt;/b&gt; - &lt;b&gt;НЕЗНАЧИТЕЛЬНЫЙ&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Секреты могут планово истекать и заменяться; своевременная ротация обычно делает старые значения непригодными.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="220" width="760" x="3360" y="1700" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bac8d3;fontSize=14;align=left;verticalAlign=middle;spacing=12;arcSize=12;strokeColor=#23445d;" value="&lt;b&gt;Шкала оценки&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#15803D&quot;&gt;&lt;b&gt;Незначительный&lt;/b&gt;&lt;/font&gt; — ограниченные последствия, быстрое восстановление.&lt;br&gt;&lt;font&gt;&lt;b style=&quot;color: rgb(254, 254, 50);&quot;&gt;Значительный&lt;/b&gt;&lt;/font&gt; — заметное влияние на процессы, клиентов или выручку.&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;Критический&lt;/b&gt;&lt;/font&gt; — существенный ущерб, массовое раскрытие/нарушение прав или остановка ключевых процессов." vertex="1">
+          <mxGeometry height="170" width="810" x="630" y="1990" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
