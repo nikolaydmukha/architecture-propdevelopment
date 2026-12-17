@@ -43,22 +43,48 @@ kind: Role
 metadata:
   name: namespace-operator
 rules:
+# Просмотр Pod, сервисов, конфигураций, событий и PVC
 - apiGroups: [""]
   resources:
     - pods
     - services
     - configmaps
+    - events
     - persistentvolumeclaims
-  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  verbs: ["get", "list", "watch"]
+
+# Просмотр логов Pod
 - apiGroups: [""]
   resources:
     - pods/log
   verbs: ["get"]
+
+# Управление сервисами, конфигурациями и PVC
+- apiGroups: [""]
+  resources:
+    - services
+    - configmaps
+    - persistentvolumeclaims
+  verbs: ["create", "update", "patch", "delete"]
+
+# Управление Deployment, ReplicaSet и StatefulSet
 - apiGroups: ["apps"]
   resources:
     - deployments
     - replicasets
     - statefulsets
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+
+# Управление Jobs
+- apiGroups: ["batch"]
+  resources:
+    - jobs
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+
+# Управление Ingress
+- apiGroups: ["networking.k8s.io"]
+  resources:
+    - ingresses
   verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
 EOF
 done
